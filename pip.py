@@ -1,5 +1,4 @@
-n = int(input())
-if n >= 18:
-    print("Доступ разрешен!")
-else:
-    print("Маловат!")
+n = input()
+N = int(input())
+for i in range(N):
+    print(n)

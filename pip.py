@@ -1,5 +1,3 @@
-n = input("Login:")
-if n != "admin":
-    print("Доступ запрещен")
-else:
-    print("Activate")
+for i in range(1,4+1):
+    i**=2
+    print(i , end=" ")

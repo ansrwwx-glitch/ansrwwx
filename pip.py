@@ -1,6 +1,3 @@
-a = int(input())
-b = int(input())
-if a > b:
-    print(a - b)
-else:
-    print(b - a)
+a = (input())
+b = (input())
+print(f"{a}-это отличный {b}!")

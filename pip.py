@@ -1,7 +1,4 @@
 n = int(input())
-a = input()
-print(n * 10)
-if not a:
-    print("Пусто")
-else:
-    print("Тексть есть")
+a = int(input())
+if n > 0 and a > 0:
+    print(n * a)

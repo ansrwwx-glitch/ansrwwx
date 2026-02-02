@@ -1,3 +1,4 @@
-n = int(input())
-if not n :
-    print("Это ноль")
+n = 2
+for i in range(1,10+1):
+    res = i * n
+    print(res)

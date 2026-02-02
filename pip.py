@@ -1,4 +1,6 @@
-n = input()
+n = int(input())
 N = int(input())
-for i in range(N):
+if n > N:
     print(n)
+else:
+    print(N)

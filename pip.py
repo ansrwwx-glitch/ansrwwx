@@ -1,4 +1,5 @@
-n = int(input())
-a = int(input())
-mid = (n+a)/2
-print(mid)
+n = input("Login:")
+if n != "admin":
+    print("Доступ запрещен")
+else:
+    print("Activate")

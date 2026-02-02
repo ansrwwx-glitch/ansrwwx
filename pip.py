@@ -1,4 +1,4 @@
 n = int(input())
-while n >= 0:
-    print(n , end=" ")
-    n-=1
+a = int(input())
+mid = (n+a)/2
+print(mid)

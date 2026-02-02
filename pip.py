@@ -1,4 +1,3 @@
-n = 1
-while n <= 5:
-    print(n , end=" ")
-    n += 1
+a = int(input())
+b = int(input())
+print(f"Сумма {a} и {b} равен {a+b}")
